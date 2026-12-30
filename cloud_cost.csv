@@ -1,0 +1,16 @@
+Date,Client,Region,Service,Cost
+2026-12-07,Client A,EMEA,Virtual Machines,1000
+2026-12-07,Client B,Americas,AKS,1500
+2026-12-07,Client C,APAC,Database,2000
+2026-12-07,Client D,EMEA,Storage,800
+2026-12-07,Client E,Americas,Networking,600
+2026-12-14,Client A,EMEA,Virtual Machines,1600
+2026-12-14,Client B,Americas,AKS,2200
+2026-12-14,Client C,APAC,Database,2600
+2026-12-14,Client D,EMEA,Storage,900
+2026-12-14,Client E,Americas,Networking,1200
+2026-12-21,Client A,EMEA,Virtual Machines,2100
+2026-12-21,Client B,Americas,AKS,3000
+2026-12-21,Client C,APAC,Database,2800
+2026-12-21,Client D,EMEA,Storage,1100
+2026-12-21,Client E,Americas,Networking,1800

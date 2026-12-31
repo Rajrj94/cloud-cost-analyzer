@@ -1,0 +1,12 @@
+cat > .dockerignore <<'EOF'
+.git
+.github
+.venv
+venv
+__pycache__
+.pytest_cache
+*.pyc
+.env
+cloud_cost.csv
+test_*.py
+EOF
